@@ -1,0 +1,77 @@
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.login-f {
+  max-width: 400px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+.login-f .h1 {
+  font-size: 28px;
+  font-weight: 600;
+  text-align: center;
+  color: #333;
+  margin-bottom: 40px;
+}
+.login-f .mb60 {
+  margin-bottom: 60px;
+}
+.login-f .mb16 {
+  margin-bottom: 16px;
+}
+.login-f .mb32 {
+  margin-bottom: 32px;
+}
+.login-f .label {
+  display: flex;
+  flex-flow: column;
+}
+.login-f .label .tt-control-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #555;
+  width: 100%;
+}
+.login-f .label .tt-input {
+  display: block;
+  margin-top: 8px;
+  padding: 12px 16px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  transition: border-color 0.2s;
+}
+.login-f .label .tt-input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+.login-f .btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #fff;
+  background-color: #007bff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.login-f .btn-shadow {
+  box-shadow: 0 2px 10px rgba(0, 123, 255, 0.3);
+}
+.login-f .btn:hover {
+  background-color: #0056b3;
+}

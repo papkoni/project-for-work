@@ -1,0 +1,71 @@
+<div class="create-user-container">
+  <h2>Add User</h2>
+
+  <div class="form-container">
+    <form>
+      <div class="form-section">
+        <h3>User Information</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Lastname / Firstname</label>
+            <div class="name-fields">
+              <input [(ngModel)]="user.lastname" name="lastname" placeholder="Lastname" required>
+              <input [(ngModel)]="user.firstname" name="firstname" placeholder="Firstname" required>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>E-Mail</label>
+            <input type="email" [(ngModel)]="user.mail" name="mail" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Role</label>
+            <select [(ngModel)]="user.role" name="role">
+              <option value="User">User</option>
+              <option value="Admin">Admin</option>
+              <option value="HR">HR</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Status</label>
+            <div class="status-toggle">
+              <input type="checkbox" [(ngModel)]="user.status" name="status">
+              <span>{{ user.status ? 'Active' : 'Inactive' }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-section">
+        <h3>Password</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Password</label>
+            <input type="password" [(ngModel)]="user.password" name="password" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Password repetition</label>
+            <input type="password" [(ngModel)]="user.passwordRepeat" name="passwordRepeat" required>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="save-button">Save</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<router-outlet></router-outlet>

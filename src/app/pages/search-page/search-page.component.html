@@ -1,0 +1,54 @@
+<div class="search-page">
+  <!-- Строка поиска и кнопка добавления -->
+  <div class="search-header">
+    <input
+      type="text"
+      [(ngModel)]="searchQuery"
+      placeholder="Search by name, email..."
+      class="search-input"
+    >
+    <a routerLink="/add-user" class="add-button">+ Add User</a>
+  </div>
+
+  <!-- Таблица пользователей -->
+  <div class="user-table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>E-Mail</th>
+          <th>Firstname</th>
+          <th>Lastname</th>
+          <th>Role</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (user of filteredUsers; track user.id) {
+          <tr>
+            <td>{{ user.id }}</td>
+            <td>{{ user.mail }}</td>
+            <td>{{ user.firstname }}</td>
+            <td>{{ user.lastname }}</td>
+            <td>{{ user.role }}</td>
+            <td>
+              @if (user.status) {
+                <span class="status-active">Active</span>
+              } @else {
+                <span class="status-inactive">Inactive</span>
+              }
+            </td>
+            <td>
+              <button (click)="deleteUser(user.id)" class="delete-button">🗑️</button>
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+
+  <router-outlet></router-outlet>
+</div>
+
+<router-outlet></router-outlet>
